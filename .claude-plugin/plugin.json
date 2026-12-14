@@ -1,0 +1,10 @@
+{
+  "name": "neu-hpc",
+  "version": "1.0.0",
+  "description": "Use Northeastern University's Explorer HPC cluster: SSH and Open OnDemand, Slurm jobs and GPUs, storage, data transfer, RC's PyTorch container, and cluster etiquette.",
+  "author": { "name": "terryye" },
+  "homepage": "https://github.com/terryye/neu-hpc-skill",
+  "repository": "https://github.com/terryye/neu-hpc-skill",
+  "license": "MIT",
+  "keywords": ["northeastern", "hpc", "slurm", "explorer", "gpu"]
+}

@@ -6,22 +6,32 @@ It distills the [Research Computing docs](https://rc-docs.northeastern.edu/en/la
 
 ## Install
 
-For all your projects:
+In Claude Code:
+
+```
+/plugin marketplace add terryye/neu-hpc-skill
+/plugin install neu-hpc@neu-hpc-skill
+```
+
+On Claude Code 2.1.275 or later, one line does both: `/plugin install neu-hpc --marketplace terryye/neu-hpc-skill`. Updates come with `/plugin marketplace update neu-hpc-skill`.
+
+Without the plugin system, copy the skill folder instead: into `~/.claude/skills/` for all your projects, or a project's `.claude/skills/` for one.
 
 ```bash
 git clone https://github.com/terryye/neu-hpc-skill.git
-cp -r neu-hpc-skill/neu-hpc ~/.claude/skills/
+cp -r neu-hpc-skill/skills/neu-hpc ~/.claude/skills/
 ```
 
-For one project, copy `neu-hpc` into that project's `.claude/skills/` instead.
+For the Claude app, zip `skills/neu-hpc` and upload it as a custom skill.
 
-Claude then uses it whenever you mention Explorer, NURC, Research Computing or a Northeastern cluster job.
+Claude then uses it whenever you mention Explorer, NURC, Research Computing or a Northeastern cluster job. To let it run commands on the cluster, set up passwordless SSH to `login.explorer.northeastern.edu` first (the skill explains how).
 
 ## Contents
 
-- `neu-hpc/SKILL.md`: the guide itself
-- `neu-hpc/references/doc-index.md`: which RC doc page answers what
-- `neu-hpc/references/storage-and-data.md`: storage, quotas and transfers in more depth
+- `.claude-plugin/`: the plugin and marketplace manifests
+- `skills/neu-hpc/SKILL.md`: the guide itself
+- `skills/neu-hpc/references/doc-index.md`: which RC doc page answers what
+- `skills/neu-hpc/references/storage-and-data.md`: storage, quotas and transfers in more depth
 
 Limits and versions change. The skill tells Claude to check the live cluster (`sinfo`, `module avail`) when a value matters.
 
