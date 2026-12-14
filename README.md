@@ -26,3 +26,7 @@ Claude then uses it whenever you mention Explorer, NURC, Research Computing or a
 Limits and versions change. The skill tells Claude to check the live cluster (`sinfo`, `module avail`) when a value matters.
 
 Not affiliated with or endorsed by Northeastern University Research Computing. For help with the cluster itself, contact RC: https://rc.northeastern.edu/support/gettinghelp/
+
+## License
+
+MIT, see [LICENSE](LICENSE).
